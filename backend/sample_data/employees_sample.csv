@@ -1,0 +1,7 @@
+employee_id,full_name,email,phone,position,department_id,attendance_pct,performance_score,task_completion_rate,training_status
+EMP010,Alexander Wright,alex.w@acme.com,+1-555-0181,Account Executive,1,94,88,92,completed
+EMP011,Elena Rostova,elena.r@acme.com,+1-555-0182,Warehouse Coordinator,3,62,48,55,not_started
+EMP012,David Kim,david.k@acme.com,+1-555-0183,Senior Accountant,2,98,94,96,completed
+EMP013,Sophia Martinez,sophia.m@acme.com,+1-555-0184,Quality Assurance,3,71,58,64,in_progress
+EMP014,Marcus Chen,marcus.c@acme.com,+1-555-0185,Database Administrator,5,91,85,89,completed
+

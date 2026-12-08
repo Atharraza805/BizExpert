@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+venv/
+.venv/
+
+# Environment variables & secrets
+.env
+backend/.env
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Node / React
+node_modules/
+dist/
+dist-ssr/
+logs/
+*.log
+*.local
+
+# Generated presentations and PDFs
+*.pdf
+*.pptx
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
